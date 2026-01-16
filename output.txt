@@ -1,0 +1,41 @@
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ ls -la
+total 68
+drwxrwxrwx 1 aaravss aaravss  4096 Jan 15 16:21 .
+drwxrwxrwx 1 aaravss aaravss  4096 Jan 15 16:22 ..
+-rwxrwxrwx 1 aaravss aaravss 61633 Jan 15 16:11 editor.png.png
+-rwxrwxrwx 1 aaravss aaravss   166 Jan 15 16:10 hello.c
+-rwxrwxrwx 1 aaravss aaravss  1853 Jan 15 16:21 output.txt
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ pwd
+/mnt/c/Users/aarav/OneDrive/Desktop/CSA1
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ whoami
+aaravss
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ mkdir test_directory
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ cd test_directory
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1/test_directory$ cd ..
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ touch sample_file.txt
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ echo "Hello from CS3650" > sample_file.txt
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ cat sample_file.txt
+Hello from CS3650
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ cp sample_file.txt sample_copy.txt
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ ls
+editor.png.png  hello.c  output.txt  sample_copy.txt  sample_file.txt  test_directory
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ ps
+    PID TTY          TIME CMD
+    277 pts/0    00:00:00 bash
+   2255 pts/0    00:00:00 ps
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ man cat
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ grep "CS3650" sample_file.txt
+Hello from CS3650
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ sort sample_file.txt
+Hello from CS3650
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$ nl hello.c
+     1  #include <stdio.h>
+
+     2  int main() {
+     3      for (int i = 0 ; i < 20; i++){
+     4          printf("Aarav Sikriwal\n");
+     5          printf("sikriwal.a@northeastern.edu\n");
+     6      }
+     7      return 0;
+     8  }
+aaravss@AaravsLaptop:/mnt/c/Users/aarav/OneDrive/Desktop/CSA1$
